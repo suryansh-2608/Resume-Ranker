@@ -1,0 +1,8 @@
+Ankit Sharma
+Email: ankit@example.com
+Experience: 5 years
+Summary:
+Data scientist with 5 years experience building ML models in Python. Strong in Pandas, Scikit-learn, TensorFlow, NLP (BERT), and SQL.
+Worked on recommendation systems, time series forecasting, and production deployments.
+Skills: Python, Pandas, Scikit-learn, TensorFlow, SQL, NLP, Docker, AWS
+Education: M.Tech in Computer Science

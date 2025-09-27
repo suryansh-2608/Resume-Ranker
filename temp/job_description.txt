@@ -1,0 +1,15 @@
+Senior Data Scientist
+
+We are looking for a Senior Data Scientist to join our AI team. 
+Responsibilities:
+- Build and deploy machine learning models (classification, regression, NLP).
+- Work with large datasets and ETL pipelines.
+- Translate business problems into ML solutions.
+- Communicate findings to stakeholders.
+
+Required Skills:
+- Python, Pandas, Scikit-learn
+- Deep learning (TensorFlow / PyTorch)
+- NLP experience (transformers, BERT, embeddings)
+- SQL, data engineering basics
+- Excellent communication and problem-solving skills

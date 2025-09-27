@@ -1,0 +1,7 @@
+Rahul Verma
+Email: rahul@example.com
+Experience: 2 years
+Summary:
+Analyst with experience in data cleaning, visualization and basic ML models. Worked on ETL, dashboarding and EDA.
+Skills: Python, Pandas, Matplotlib, Seaborn, SQL, Tableau
+Education: BSc in Statistics

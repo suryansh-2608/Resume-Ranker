@@ -1,0 +1,7 @@
+Neha Gupta
+Email: neha@example.com
+Experience: 3 years
+Summary:
+Machine Learning engineer focused on NLP and production ML systems. Experience fine-tuning transformers, building REST APIs, and model monitoring.
+Skills: Python, Transformers, HuggingFace, PyTorch, Docker, Kubernetes, SQL
+Education: B.Tech in Information Technology

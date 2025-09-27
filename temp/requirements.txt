@@ -1,0 +1,9 @@
+streamlit
+pandas
+numpy
+scikit-learn
+nltk
+sentence-transformers
+python-multipart
+PyPDF2
+python-docx
